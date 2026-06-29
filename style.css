@@ -3,7 +3,7 @@ height: 100vh;
 display: flex;
 justify-content: center;
 align-items: center;
-{
+}
 
 a {
 text-decoration: none;
@@ -15,7 +15,7 @@ padding: 40px 80px;
 position: relative;
 transition: all 1s;
 overflow: hidden;
-{
+}
 
 a:before {
 content: '';
@@ -28,7 +28,7 @@ background-color: #351435;
 z-index: -1;
 transform: translateY(-100%);
 transition: all 1s;
-{
+}
 
 a:hover:before {
 transform: translatY(0);
